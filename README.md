@@ -62,8 +62,3 @@ The entire project is implemented in a **Jupyter Notebook (.ipynb)**, making it 
 The model performs efficiently in distinguishing between fake and real news articles.
 
 ---
-
-## ▶️ How to Run
-1. Clone the repository:
-```bash
-git clone https://github.com/your-username/fake-news-prediction.git
